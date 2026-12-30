@@ -4,7 +4,7 @@
 {"uses": "actions/checkout@v4"},
 {"uses": "actions/setup-node@v4", "with": {"node-version": 20}},
 {"uses": "actions/setup-java@v4", "with": {"distribution": "temurin", "java-version": 17}},
-{"run": "unzip -o nightmare.zip"},{"run": "unzip -o nightmare*.zip"},
+{"run": "unzip -o 'nightmare*.zip'"},
 {"run": "bash build.sh"},
 {"uses": "actions/upload-artifact@v4", "with": {"name": "Nightmare-APK", "path": "Nightmare.apk"}}
 ]}}}
