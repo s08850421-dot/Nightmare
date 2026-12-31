@@ -1,10 +1,10 @@
 {"name": "Build APK",
-"on": ["push", "workflow_dispatch"],
+"on": ["workflow_dispatch", "push"],
 "jobs": {"apk": {"runs-on": "ubuntu-latest", "steps": [
 {"uses": "actions/checkout@v4"},
 {"uses": "actions/setup-node@v4", "with": {"node-version": 20}},
 {"uses": "actions/setup-java@v4", "with": {"distribution": "temurin", "java-version": 17}},
-{"run": "unzip -o 'nightmare*.zip'"},
+{"run": "unzip -o 'nightmare2*.zip'"},
 {"run": "bash build.sh"},
-{"uses": "actions/upload-artifact@v4", "with": {"name": "Nightmare-APK", "path": "Nightmare.apk"}}
+{"uses": "actions/upload-artifact@v4", "with": {"name": "Nightmare2-APK", "path": "Nightmare2.apk"}}
 ]}}}
